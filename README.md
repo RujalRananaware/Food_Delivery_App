@@ -1,16 +1,31 @@
-# React + Vite
+The Food Delivery App is a responsive web application developed using React.js, JavaScript, HTML5, and CSS3. It allows users to browse food products, add or remove items from the cart, manage quantities, and calculate the total price dynamically.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+🚀 Features
 
-Currently, two official plugins are available:
+Browse available food products.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Add items to the shopping cart.
 
-## React Compiler
+Remove items from the cart.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Increase or decrease product quantities.
 
-## Expanding the Oxlint configuration
+Calculate the total price dynamically.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Manage cart data using React State.
+
+Reusable React components.
+
+Responsive and user-friendly interface.
+
+🛠️ Technologies Used
+
+Frontend: React.js, JavaScript (ES6)
+
+Markup: HTML5
+
+Styling: CSS3
+
+Development Tools: Visual Studio Code, Git, GitHub
+
+Package Manager: npm
